@@ -1,0 +1,1 @@
+@rpath/zametki_app.debug.dylib
